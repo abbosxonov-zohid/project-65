@@ -1,0 +1,27 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+
+.column {
+  background: #1e293b;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+.card {
+  background: #38bdf8;
+  color: black;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: grab;
+}
